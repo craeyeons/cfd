@@ -1,0 +1,1 @@
+conda create -n fenics-dev -c conda-forge python=3.10 fenics matplotlib
